@@ -1,320 +1,481 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jeni Vairansyah | 11 PPLG 2 - SMKN 4 Kota Tasikmalaya</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Jeni Vairansyah - Personal Luxury Portfolio">
+  <title>Jeni Vairansyah | Luxury Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="bg-grid"></div>
-    <div class="ambient-glow glow-1"></div>
-    <div class="ambient-glow glow-2"></div>
 
-    <!-- HALAMAN 1: KARTU PROFIL UTAMA -->
-    <main class="container" id="profile-view">
-        <div class="luxury-card" id="spotlight-card">
-            
-            <!-- Top Bar: Status Sekolah & Tombol Share -->
-            <div class="card-top-bar">
-                <div class="status-badge">
-                    <span class="pulse-dot"></span>
-                    <span>SMKN 4 Tasikmalaya • 11 PPLG 2</span>
-                </div>
-                <button type="button" class="icon-btn" id="share-btn" title="Bagikan Profil" aria-label="Bagikan Profil">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg>
-                </button>
-            </div>
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div class="grid-overlay"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
 
-            <!-- Profil Utama -->
-            <header class="profile-section">
-                <div class="avatar-wrapper">
-                    <div class="gold-ring"></div>
-                    <img src="kucing.jpg" alt="Jeni Vairansyah" class="avatar">
-                    <div class="verified-badge" title="11 PPLG 2 Student">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
-                    </div>
-                </div>
+<div class="page-loader" id="pageLoader">
+  <div class="loader-logo">J.V.</div>
+  <div class="loader-line"><span></span></div>
+  <p>LOADING EXPERIENCE</p>
+</div>
 
-                <h1 class="name">JENI VAIRANSYAH</h1>
-                <p class="school-tag">11 PPLG 2 • SMKN 4 TASIKMALAYA</p>
-                
-                <p class="role">
-                    <span id="typewriter">HTML • CSS • Desain</span><span class="cursor">|</span>
-                </p>
-                
-                <p class="bio-desc">
-                    Pelajar SMKN 4 Kota Tasikmalaya jurusan Pengembangan Perangkat Lunak dan Gim (11 PPLG 2). Fokus mempelajari pemrograman web frontend, struktur antarmuka, dan desain kreatif.
-                </p>
-            </header>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-            <!-- Statistik Keahlian Utama dengan Logo -->
-            <section class="stats-grid">
-                <div class="stat-item">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="margin-bottom: 4px;"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
-                    <span class="stat-value">HTML</span>
-                    <span class="stat-label">Structure</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="margin-bottom: 4px;"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>
-                    <span class="stat-value">CSS</span>
-                    <span class="stat-label">Styling</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 4px;"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
-                    <span class="stat-value">UI/UX</span>
-                    <span class="stat-label">Desain</span>
-                </div>
-            </section>
-                <!-- Bar Progres Belajar -->
-            <section class="skills-progress">
-                <div class="skill-bar-item">
-                    <div class="skill-info">
-                        <span>HTML5 Structure</span>
-                        <span>85%</span>
-                    </div>
-                    <div class="progress-track">
-                        <div class="progress-fill" style="--target-width: 85%;"></div>
-                    </div>
-                </div>
+<header class="navbar" id="navbar">
+  <a href="#home" class="logo">J.V<span>.</span></a>
 
-                <div class="skill-bar-item">
-                    <div class="skill-info">
-                        <span>CSS3 & Responsive Layout</span>
-                        <span>80%</span>
-                    </div>
-                    <div class="progress-track">
-                        <div class="progress-fill" style="--target-width: 80%;"></div>
-                    </div>
-                </div>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
 
-                <div class="skill-bar-item">
-                    <div class="skill-info">
-                        <span>UI/UX & Desain Kreatif</span>
-                        <span>75%</span>
-                    </div>
-                    <div class="progress-track">
-                        <div class="progress-fill" style="--target-width: 75%;"></div>
-                    </div>
-                </div>
-            </section>
+  <nav class="nav-menu" id="navMenu">
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#music" class="nav-link">Music</a>
+    <a href="#materi" class="nav-link">Materi</a>
+    <a href="#journey" class="nav-link">Journey</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+</header>
 
-            <!-- Tombol Aksi Utama -->
-            <section class="cta-group">
-                <button type="button" class="btn-gold" id="open-contact-btn">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="8" cy="10" r="2"></circle><path d="M14 10h4"></path><path d="M14 14h4"></path><path d="M6 16c0-1.5 1-2 2-2s2 .5 2 2"></path></svg>
-                    <span>Kontak Jeni Vairansyah</span>
-                </button>
-                <button type="button" class="btn-outline" data-open-materi="materi-top">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
-                    <span>Materi PPLG</span>
-                </button>
-            </section>
+<main>
 
-            <!-- Bagian Fokus Belajar & Aktivitas PPLG -->
-            <section class="links-section" id="aktivitas-pplg">
-                <h2 class="section-title">FOKUS BELAJAR & AKTIVITAS PPLG</h2>
-                
-                <a href="#html-css" class="link-card" data-open-materi="html-css">
-                    <div class="link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="2" y1="20" x2="22" y2="20"></line><polyline points="9 8 6 11 9 14"></polyline><polyline points="15 8 18 11 15 14"></polyline></svg>
-                    </div>
-                    <div class="link-text">
-                        <h3>Pemrograman Web Dasar (HTML5 & CSS3)</h3>
-                        <p>Klik untuk membaca pengertian struktur semantik web & styling modern</p>
-                    </div>
-                    <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
+  <!-- HOME -->
+  <section class="hero section" id="home">
+    <div class="hero-content reveal">
+      <span class="eyebrow">PERSONAL PORTFOLIO · 2026</span>
 
-                <a href="#ui-ux" class="link-card" data-open-materi="ui-ux">
-                    <div class="link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
-                    </div>
-                    <div class="link-text">
-                        <h3>Desain Antarmuka & Kartu Profil Digital</h3>
-                        <p>Klik untuk membaca pengertian UI/UX, pemilihan warna, & tata letak</p>
-                    </div>
-                    <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
+      <div class="availability">
+        <span class="availability-dot"></span>
+        Learning & Building Digital Projects
+      </div>
 
-                <a href="#javascript" class="link-card" data-open-materi="javascript">
-                    <div class="link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
-                    </div>
-                    <div class="link-text">
-                        <h3>Logika Pemrograman & Dasar JavaScript</h3>
-                        <p>Klik untuk membaca pengertian algoritma & interaksi halaman web</p>
-                    </div>
-                    <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
+      <div class="profile-image">
+        <span class="profile-ring"></span>
+        <img src="kucing.jpg" alt="Foto profil Jeni" onerror="this.style.display='none'">
+      </div>
 
-                <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="link-card">
-                    <div class="link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-                    </div>
-                    <div class="link-text">
-                        <h3>Diskusi & Belajar Bareng 11 PPLG 2</h3>
-                        <p>Terbuka untuk kerja kelompok, bertukar materi, dan belajar ngoding bersama</p>
-                    </div>
-                    <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-            </section>
-                <!-- Media Sosial dengan Logo SVG + Nama -->
-            <footer class="social-section">
-                <h2 class="section-title">MEDIA SOSIAL JENI VAIRANSYAH</h2>
-                <div class="social-grid">
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                        <span>Instagram</span>
-                    </a>
-                    <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-                        <span>TikTok</span>
-                    </a>
-                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                        <span>YouTube</span>
-                    </a>
-                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="https://wa.me/6285942508439?s=t" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg>
-                        <span>WhatsApp</span>
-                    </a>
-                </div>
-                <p class="copyright">&copy; 2026 JENI VAIRANSYAH • 11 PPLG 2 SMKN 4 KOTA TASIKMALAYA.</p>
-            </footer>
-        </div>
-    </main>
-        <!-- HALAMAN 2: WEB PENGERTIAN & MATERI PPLG -->
-    <section class="materi-container hidden" id="materi-view">
-        <div class="luxury-card" id="materi-top">
-            <div class="card-top-bar">
-                <button type="button" class="back-btn" id="back-to-profile-btn">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-                    <span>Kembali ke Profil</span>
-                </button>
-                <div class="status-badge">
-                    <span class="pulse-dot"></span>
-                    <span>Materi 11 PPLG 2</span>
-                </div>
-            </div>
-            
-            <header class="profile-section">
-                <h1 class="name">FOKUS BELAJAR PPLG</h1>
-                <p class="school-tag">PENGERTIAN & DASAR PEMROGRAMAN</p>
-                <p class="bio-desc">
-                    Ringkasan materi yang dipelajari oleh Jeni Vairansyah di jurusan Pengembangan Perangkat Lunak dan Gim (SMKN 4 Tasikmalaya).
-                </p>
-            </header>
-            
-            <!-- Materi 1 -->
-            <article class="materi-card" id="html-css">
-                <div class="materi-header">
-                    <div class="link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="2" y1="20" x2="22" y2="20"></line><polyline points="9 8 6 11 9 14"></polyline><polyline points="15 8 18 11 15 14"></polyline></svg>
-                    </div>
-                    <h2>1. Pemrograman Web Dasar (HTML5 & CSS3)</h2>
-                </div>
-                <p class="materi-desc">
-                    <strong>HTML (HyperText Markup Language)</strong> adalah bahasa standar untuk menyusun struktur halaman web, sedangkan <strong>CSS (Cascading Style Sheets)</strong> mengatur warna, tata letak, dan tampilan agar responsif di layar HP maupun laptop.
-                </p>
-                <ul class="materi-points">
-                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span><strong>HTML5 Semantik:</strong> Menggunakan tag &lt;header&gt;, &lt;main&gt;, &lt;section&gt;, dan &lt;footer&gt;.</span></li>
-                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span><strong>CSS3 Layouting:</strong> Mengatur tata letak dengan Flexbox dan CSS Grid.</span></li>
-                </ul>
-            </article>
-            
-            <!-- Materi 2 -->
-            <article class="materi-card" id="ui-ux">
-                <div class="materi-header">
-                    <div class="link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
-                    </div>
-                    <h2>2. Desain Antarmuka (UI/UX Design)</h2>
-                </div>
-                <p class="materi-desc">
-                    <strong>UI (User Interface)</strong> berfokus pada keindahan visual tampilan aplikasi (warna, font, ikon), sedangkan <strong>UX (User Experience)</strong> berfokus pada kenyamanan dan kemudahan pengguna saat mengakses web.
-                </p>
-                <ul class="materi-points">
-                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span><strong>Konsistensi Visual:</strong> Memadukan tema gelap dengan aksen emas yang nyaman dibaca.</span></li>
-                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span><strong>Responsif Mobile:</strong> Tampilan menyesuaikan layar smartphone secara otomatis.</span></li>
-                </ul>
-            </article>
-            
-            <!-- Materi 3 -->
-            <article class="materi-card" id="javascript">
-                <div class="materi-header">
-                    <div class="link-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
-                    </div>
-                    <h2>3. Logika Pemrograman & Dasar JavaScript</h2>
-                </div>
-                <p class="materi-desc">
-                    <strong>Logika Pemrograman</strong> adalah alur berpikir terstruktur untuk memecahkan masalah, dan <strong>JavaScript</strong> membuat halaman web menjadi interaktif (seperti animasi ketik, pop-up kontak, dan perpindahan halaman).
-                </p>
-                <ul class="materi-points">
-                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span><strong>DOM Manipulation:</strong> Mengubah konten halaman secara dinamis tanpa reload.</span></li>
-                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span><strong>Event Handling:</strong> Merespons aksi klik tombol dari pengguna.</span></li>
-                </ul>
-            </article>
-            
-            <footer class="social-section">
-                <button type="button" class="btn-gold" id="back-to-profile-bottom" style="width: 100%; margin-bottom: 1.25rem;">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
-                    <span>Kembali ke Kartu Profil Jeni</span>
-                </button>
-                <p class="copyright">&copy; 2026 JENI VAIRANSYAH • 11 PPLG 2 SMKN 4 KOTA TASIKMALAYA.</p>
-            </footer>
-        </div>
-    </section>
-    
-    <!-- MODAL KONTAK JENI VAIRANSYAH -->
-    <div class="modal-overlay" id="contact-modal" aria-hidden="true">
-        <div class="modal-box">
-            <button type="button" class="close-modal" id="close-modal-btn" aria-label="Tutup">&times;</button>
-            <div class="modal-header">
-                <div class="modal-crown">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"></path></svg>
-                </div>
-                <h3>JENI VAIRANSYAH</h3>
-                <p>11 PPLG 2 • SMKN 4 Kota Tasikmalaya</p>
-            </div>
-            <div class="contact-list">
-                <div class="contact-item">
-                    <div>
-                        <span class="c-label">WhatsApp / Telepon</span>
-                        <span class="c-value">+62 859-4250-8439</span>
-                    </div>
-                    <button type="button" class="copy-btn" data-copy="+6285942508439" title="Salin Nomor">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                    </button>
-                </div>
-                <div class="contact-item">
-                    <div>
-                        <span class="c-label">Email</span>
-                        <span class="c-value">rambutbuuk@gmail.com</span>
-                    </div>
-                    <button type="button" class="copy-btn" data-copy="rambutbuuk@gmail.com" title="Salin Email">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                    </button>
-                </div>
-            </div>
-        </div>
+      <h1>Jeni <span>Vairansyah</span></h1>
+
+      <p class="hero-subtitle">
+        <i></i> CREATIVE · TECHNOLOGY · FUTURE <i></i>
+      </p>
+
+      <p class="hero-description">
+        Pelajar PPLG yang tertarik pada teknologi, pemrograman,
+        desain digital, dan pengembangan aplikasi.
+        Membangun ide menjadi karya digital.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-gold">Explore My Work ↗</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+
+      <p class="location-text">Tasikmalaya, Jawa Barat · Indonesia</p>
     </div>
-    
-    <!-- NOTIFIKASI TOAST -->
-    <div class="toast" id="toast"></div>
-    
-    <!-- PEMANGGILAN FILE JAVASCRIPT -->
-    <script src="script.js"></script>
+
+    <a href="#about" class="scroll-indicator">SCROLL TO EXPLORE ↓</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section-padding" id="about">
+    <div class="section-heading reveal">
+      <span class="eyebrow">GET TO KNOW ME</span>
+      <h2>About <span>Me</span></h2>
+      <p>Kenali saya lebih dekat.</p>
+    </div>
+
+    <div class="about-layout">
+      <div class="glass-card about-main reveal">
+        <span class="small-label">INTRODUCTION</span>
+        <h3>Turning Ideas Into Digital Experiences.</h3>
+        <p>
+          Halo! Saya Jeni Vairansyah, seorang pelajar dari
+          SMKN 4 Kota Tasikmalaya, jurusan Pengembangan
+          Perangkat Lunak dan Gim (PPLG).
+        </p>
+        <p>
+          Saya memiliki ketertarikan pada pembuatan website,
+          aplikasi, teknologi AI, dan desain antarmuka.
+          Saya terus belajar untuk mengembangkan kemampuan
+          dan menciptakan proyek digital.
+        </p>
+      </div>
+
+      <div class="about-details reveal">
+        <div class="detail-item"><span>Nama</span><strong>Jeni Vairansyah</strong></div>
+        <div class="detail-item"><span>Asal</span><strong>Tasikmalaya, Jawa Barat</strong></div>
+        <div class="detail-item"><span>Sekolah</span><strong>SMKN 4 Kota Tasikmalaya</strong></div>
+        <div class="detail-item"><span>Kelas</span><strong>XI PPLG 2</strong></div>
+        <div class="detail-item"><span>Bidang</span><strong>Web Development</strong></div>
+      </div>
+    </div>
+
+    <div class="stats-grid reveal">
+      <div class="stat-card"><strong>06+</strong><span>Digital Projects</span></div>
+      <div class="stat-card"><strong>04</strong><span>Learning Skills</span></div>
+      <div class="stat-card"><strong>2026</strong><span>My Journey</span></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-padding" id="skills">
+    <div class="section-heading reveal">
+      <span class="eyebrow">MY EXPERTISE</span>
+      <h2>My <span>Skills</span></h2>
+      <p>Kemampuan yang sedang saya pelajari.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-heading"><h3>HTML</h3><span>Learning</span></div>
+        <div class="skill-track"><div class="skill-progress" data-width="75%"></div></div>
+        <p>Struktur halaman website.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-heading"><h3>CSS</h3><span>Learning</span></div>
+        <div class="skill-track"><div class="skill-progress" data-width="65%"></div></div>
+        <p>Desain dan tampilan website.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-heading"><h3>JavaScript</h3><span>Learning</span></div>
+        <div class="skill-track"><div class="skill-progress" data-width="45%"></div></div>
+        <p>Interaksi dan fungsi website.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-heading"><h3>UI/UX Design</h3><span>Learning</span></div>
+        <div class="skill-track"><div class="skill-progress" data-width="50%"></div></div>
+        <p>Desain pengalaman pengguna.</p>
+      </div>
+    </div>
+
+    <div class="expertise-grid">
+      <div class="expertise-card reveal"><span>01</span><h3>Web Development</h3><p>Membangun website.</p></div>
+      <div class="expertise-card reveal"><span>02</span><h3>Creative Design</h3><p>Membuat desain digital.</p></div>
+      <div class="expertise-card reveal"><span>03</span><h3>AI Technology</h3><p>Mempelajari teknologi AI.</p></div>
+      <div class="expertise-card reveal"><span>04</span><h3>Problem Solving</h3><p>Menyelesaikan masalah.</p></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-padding" id="projects">
+    <div class="section-heading reveal">
+      <span class="eyebrow">MY CREATIONS</span>
+      <h2>Selected <span>Projects</span></h2>
+      <p>Beberapa ide dan proyek digital saya.</p>
+    </div>
+
+    <div class="project-toolbar">
+      <input type="search" id="projectSearch" placeholder="Cari project...">
+      <span id="projectCount">06 PROJECTS</span>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card reveal" data-title="Personal Portfolio" data-category="website">
+        <div class="project-visual visual-one">01</div>
+        <span class="project-category">PERSONAL WEBSITE</span>
+        <h3>Personal Portfolio</h3>
+        <p>Website profil pribadi dengan desain luxury hitam dan emas.</p>
+        <button class="project-open" type="button" data-project="portfolio">Open Project ↗</button>
+      </article>
+
+      <article class="project-card reveal" data-title="VYRO Ultra" data-category="video">
+        <div class="project-visual visual-two">02</div>
+        <span class="project-category">VIDEO PLATFORM</span>
+        <h3>VYRO Ultra</h3>
+        <p>Konsep website streaming video modern.</p>
+        <button class="project-open" type="button" data-project="vyro">Open Project ↗</button>
+      </article>
+
+      <article class="project-card reveal" data-title="AI Chat Assistant" data-category="ai">
+        <div class="project-visual visual-three">03</div>
+        <span class="project-category">AI TECHNOLOGY</span>
+        <h3>AI Chat Assistant</h3>
+        <p>Eksperimen chatbot sederhana untuk menjawab pertanyaan.</p>
+        <button class="project-open" type="button" data-project="ai">Open Project ↗</button>
+      </article>
+
+      <article class="project-card reveal" data-title="Music Web App" data-category="music">
+        <div class="project-visual visual-four">04</div>
+        <span class="project-category">MUSIC PLATFORM</span>
+        <h3>Music Web App</h3>
+        <p>Konsep tampilan aplikasi musik dan playlist.</p>
+        <button class="project-open" type="button" data-project="music">Open Project ↗</button>
+      </article>
+
+      <article class="project-card reveal" data-title="Admin Dashboard" data-category="dashboard">
+        <div class="project-visual visual-five">05</div>
+        <span class="project-category">DASHBOARD</span>
+        <h3>Admin Dashboard</h3>
+        <p>Konsep dashboard untuk mengelola aktivitas.</p>
+        <button class="project-open" type="button" data-project="admin">Open Project ↗</button>
+      </article>
+
+      <article class="project-card reveal" data-title="Productivity App" data-category="productivity">
+        <div class="project-visual visual-six">06</div>
+        <span class="project-category">PRODUCTIVITY</span>
+        <h3>Productivity App</h3>
+        <p>Aplikasi sederhana untuk tugas dan catatan.</p>
+        <button class="project-open" type="button" data-project="productivity">Open Project ↗</button>
+      </article>
+    </div>
+
+    <p id="emptySearch" hidden>Project tidak ditemukan.</p>
+
+    <!-- PROJECT WORKSPACE -->
+    <section class="project-workspace glass-card" id="projectWorkspace" hidden>
+      <div class="workspace-header">
+        <div>
+          <span class="eyebrow">PROJECT WORKSPACE</span>
+          <h2 id="workspaceTitle">Project</h2>
+          <p id="workspaceDescription"></p>
+        </div>
+        <button id="closeWorkspace" class="workspace-close" type="button">×</button>
+      </div>
+
+      <div class="tool-pane" id="tool-portfolio" hidden>
+        <h3>Personal Portfolio</h3>
+        <p>Selamat datang di website profil Jeni Vairansyah.</p>
+        <a href="#home" class="btn btn-gold">Kembali ke Home</a>
+      </div>
+
+      <div class="tool-pane" id="tool-vyro" hidden>
+        <h3>VYRO Ultra</h3>
+        <p>Cari video melalui YouTube.</p>
+        <form id="videoSearchForm" class="inline-form">
+          <input type="search" id="videoSearchInput" placeholder="Cari video...">
+          <button class="btn btn-gold" type="submit">Search</button>
+        </form>
+        <div id="videoSearchResult" class="tool-result"></div>
+      </div>
+
+      <div class="tool-pane" id="tool-ai" hidden>
+        <h3>J.V Assistant</h3>
+        <p>Chatbot demo sederhana.</p>
+        <div id="chatWindow" class="chat-window">
+          <div class="chat-bubble bot">Halo! Ada yang ingin kamu tanyakan?</div>
+        </div>
+        <form id="aiForm" class="inline-form">
+          <input type="text" id="aiInput" placeholder="Tulis pesan..." autocomplete="off">
+          <button class="btn btn-gold" type="submit">Kirim</button>
+        </form>
+        <p id="aiStatus" class="tool-status">Demo assistant siap.</p>
+      </div>
+
+      <div class="tool-pane" id="tool-music" hidden>
+        <h3>My Spotify Playlist</h3>
+        <p>Putar playlist favorit melalui Spotify.</p>
+        <iframe class="spotify-embed"
+          src="https://open.spotify.com/embed/playlist/0onI7d7C0Hu2MrRVA7gehK"
+          title="Spotify playlist"
+          width="100%" height="352"
+          loading="lazy"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+        <a class="btn btn-outline spotify-direct"
+          href="https://open.spotify.com/playlist/0onI7d7C0Hu2MrRVA7gehK?si=8Ol6Yx3YRPKsSJYXJaojHg"
+          target="_blank" rel="noopener noreferrer">Buka Spotify ↗</a>
+      </div>
+
+      <div class="tool-pane" id="tool-admin" hidden>
+        <h3>Dashboard Overview</h3>
+        <div class="admin-stats">
+          <div><strong id="adminProjectTotal">06</strong><span>Projects</span></div>
+          <div><strong id="adminTaskTotal">00</strong><span>Tasks</span></div>
+          <div><strong id="adminNoteStatus">Empty</strong><span>Notes</span></div>
+        </div>
+        <button id="refreshDashboard" class="btn btn-outline" type="button">Refresh Dashboard</button>
+      </div>
+
+      <div class="tool-pane" id="tool-productivity" hidden>
+        <h3>My Tasks</h3>
+        <form id="taskForm" class="inline-form">
+          <input type="text" id="taskInput" placeholder="Tambahkan tugas...">
+          <button class="btn btn-gold" type="submit">Tambah</button>
+        </form>
+        <ul id="taskList" class="task-list"></ul>
+
+        <div class="notes-area">
+          <h3>Quick Notes</h3>
+          <textarea id="noteInput" rows="5" placeholder="Tulis catatan..."></textarea>
+          <button id="saveNote" class="btn btn-gold" type="button">Simpan Catatan</button>
+          <p id="noteStatus"></p>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- MUSIC -->
+  <section class="section section-padding" id="music">
+    <div class="section-heading reveal">
+      <span class="eyebrow">MY FAVORITE MUSIC</span>
+      <h2>My Spotify <span>Playlist</span></h2>
+      <p>Musik favorit yang menemani aktivitas saya.</p>
+    </div>
+
+    <div class="music-card reveal">
+      <div class="music-cover">
+        <div class="music-symbol">♫</div>
+        <span>J.V. MUSIC COLLECTION</span>
+        <h3>My Favorite Playlist</h3>
+        <p>PERSONAL PLAYLIST</p>
+      </div>
+
+      <div class="music-info">
+        <span class="small-label">LISTEN ON SPOTIFY</span>
+        <h3>My Personal Playlist</h3>
+        <p>Putar koleksi lagu favorit saya melalui Spotify.</p>
+      </div>
+
+      <iframe
+        class="spotify-embed"
+        src="https://open.spotify.com/embed/playlist/0onI7d7C0Hu2MrRVA7gehK?utm_source=generator"
+        title="Jeni Spotify Playlist"
+        width="100%" height="352"
+        loading="lazy"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+
+      <p class="spotify-fallback">
+        Jika pemutar tidak muncul, buka playlist langsung melalui tombol di bawah.
+      </p>
+
+      <a class="btn btn-gold spotify-direct"
+        href="https://open.spotify.com/playlist/0onI7d7C0Hu2MrRVA7gehK?si=8Ol6Yx3YRPKsSJYXJaojHg"
+        target="_blank" rel="noopener noreferrer">
+        Open My Spotify Playlist ↗
+      </a>
+    </div>
+  </section>
+
+  <!-- MATERI -->
+  <section class="section section-padding" id="materi">
+    <div class="section-heading reveal">
+      <span class="eyebrow">MY LEARNING SPACE</span>
+      <h2>Learning <span>Materials</span></h2>
+      <p>Materi yang sedang saya pelajari di PPLG.</p>
+    </div>
+
+    <div class="materials-grid">
+      <div class="material-card reveal"><span>01</span><h3>HTML & CSS</h3><p>Belajar struktur dan desain website.</p></div>
+      <div class="material-card reveal"><span>02</span><h3>JavaScript</h3><p>Belajar logika dan interaksi website.</p></div>
+      <div class="material-card reveal"><span>03</span><h3>UI/UX Design</h3><p>Belajar membuat desain antarmuka.</p></div>
+    </div>
+
+    <div class="learning-group reveal">
+      <h3>Diskusi & Belajar Bareng 11 PPLG 2</h3>
+      <p>Gabung grup diskusi dan belajar bersama.</p>
+      <a class="btn btn-gold"
+        href="https://chat.whatsapp.com/HxZEzlQvn3XDg4nUG8j8Hu?s=cl&p=a&iam=2"
+        target="_blank" rel="noopener noreferrer">
+        Gabung Grup WhatsApp ↗
+      </a>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="section section-padding" id="journey">
+    <div class="section-heading reveal">
+      <span class="eyebrow">MY DEVELOPMENT</span>
+      <h2>My <span>Journey</span></h2>
+      <p>Perjalanan belajar dan mengembangkan kemampuan.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <span>2024 — 2025</span>
+        <h3>Discovering Technology</h3>
+        <p>Mulai mengenal dunia teknologi dan komputer.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <span>2025 — 2026</span>
+        <h3>Learning PPLG</h3>
+        <p>Belajar pemrograman, website, dan desain digital.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <span>2026 — FUTURE</span>
+        <h3>Building Digital Projects</h3>
+        <p>Mengembangkan ide menjadi proyek digital.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-padding" id="contact">
+    <div class="section-heading reveal">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h2>Let's <span>Connect</span></h2>
+      <p>Temukan saya melalui media sosial.</p>
+    </div>
+
+    <div class="social-grid">
+      <a class="social-card" href="https://www.instagram.com/zensv_777" target="_blank" rel="noopener noreferrer">
+        <span>◎</span><div><strong>Instagram</strong><small>@zensv_777</small></div><b>↗</b>
+      </a>
+
+      <a class="social-card" href="https://tiktok.com/@jeni.1jen" target="_blank" rel="noopener noreferrer">
+        <span>♪</span><div><strong>TikTok</strong><small>@jeni.1jen</small></div><b>↗</b>
+      </a>
+
+      <a class="social-card" href="https://www.youtube.com/@Jeni.vairansyah" target="_blank" rel="noopener noreferrer">
+        <span>▶</span><div><strong>YouTube</strong><small>Jeni Vairansyah</small></div><b>↗</b>
+      </a>
+
+      <a class="social-card" href="https://github.com/vairansyah" target="_blank" rel="noopener noreferrer">
+        <span>⌘</span><div><strong>GitHub</strong><small>vairansyah</small></div><b>↗</b>
+      </a>
+
+      <a class="social-card" href="https://id.linkedin.com/in/jeni-vairansyah-124773392" target="_blank" rel="noopener noreferrer">
+        <span>in</span><div><strong>LinkedIn</strong><small>Jeni Vairansyah</small></div><b>↗</b>
+      </a>
+
+      <a class="social-card" href="https://wa.me/6285942508439" target="_blank" rel="noopener noreferrer">
+        <span>☏</span><div><strong>WhatsApp</strong><small>Contact me</small></div><b>↗</b>
+      </a>
+    </div>
+
+    <div class="email-box reveal">
+      <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
+      <h2>Let's Create Something <span>Extraordinary.</span></h2>
+      <p>Punya pertanyaan atau ingin menghubungi saya?</p>
+
+      <a class="btn btn-gold"
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=rambutbuuk%40gmail.com&su=Hello%20Jeni&body=Halo%20Jeni%2C%20saya%20ingin%20menghubungi%20kamu."
+        target="_blank" rel="noopener noreferrer">
+        ✉ Kirim Email melalui Gmail ↗
+      </a>
+
+      <button class="btn btn-outline" id="copyEmail" type="button">
+        Salin Alamat Email
+      </button>
+
+      <p class="email-address">rambutbuuk@gmail.com</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <a href="#home" class="footer-logo">J.V.</a>
+  <p>Designed & Built by Jeni Vairansyah</p>
+  <span>© 2026 · ALL RIGHTS RESERVED</span>
+</footer>
+
+<button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+
+<script src="script.js"></script>
 </body>
 </html>
